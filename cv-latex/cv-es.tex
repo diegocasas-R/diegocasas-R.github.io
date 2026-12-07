@@ -1,0 +1,249 @@
+% =====================================================================
+%  CV de Diego Alejandro Casas-Ramírez (español)
+%  Cómo actualizarlo:
+%   - Cada línea del CV es un comando \item[AÑO] Texto.
+%   - Para agregar algo nuevo, copia una línea \item[...] y pégala arriba
+%     dentro de su sección (el orden es del más reciente al más antiguo).
+%   - Cambia la fecha de "Última actualización" al final del preámbulo.
+%   - Compila con pdfLaTeX (por ejemplo, en Overleaf) y descarga el PDF.
+%   - Sube el PDF a tu sitio con el nombre cv-es.pdf.
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage{charter}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+% --- Colores y estilo -------------------------------------------------
+\definecolor{acento}{HTML}{1D2BD8}
+\definecolor{gris}{HTML}{5B5F6B}
+\newcommand{\actualizado}{diciembre de 2026}  % <-- cambia esta fecha
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\color{gris}Diego Alejandro Casas-Ramírez · CV}
+\fancyfoot[R]{\small\color{gris}Actualizado: \actualizado\ · \thepage}
+
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries\color{acento}}{}{0pt}{}[\vspace{-0.6em}\color{acento}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{1.2em}{0.6em}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{0.8em}{0.3em}
+
+% Lista con el año a la izquierda
+\newenvironment{cvlista}
+  {\begin{description}[leftmargin=5.2em,labelwidth=4.6em,labelsep=0.6em,
+     itemsep=0.35em,parsep=0pt,font=\normalfont\color{gris}]}
+  {\end{description}}
+
+\begin{document}
+
+% --- Encabezado -------------------------------------------------------
+{\LARGE\bfseries Diego Alejandro Casas-Ramírez}\par
+\vspace{0.4em}
+{\color{gris}Estudiante doctoral · Universidad de Leiden y Universidad Diego Portales}\par
+\vspace{0.6em}
+\begin{tabular}{@{}l@{\hspace{2.5em}}l@{}}
+Correo: \href{mailto:diego.casas@mail.udp.cl}{diego.casas@mail.udp.cl} & ORCID: \href{https://orcid.org/0000-0001-6414-364X}{0000-0001-6414-364X} \\
+\phantom{Correo: }\href{mailto:casasramirezda@vuw.leidenuniv.nl}{casasramirezda@vuw.leidenuniv.nl} & \href{https://scholar.google.es/citations?user=0y1VVCcAAAAJ}{Google Scholar} \\
+Universidad Diego Portales, Ejército 260, Santiago, Chile & \\
+\end{tabular}
+
+\section{Posiciones actuales}
+\begin{cvlista}
+\item[2025--] Estudiante doctoral en cotutela. Universidad de Leiden (Países Bajos) y Universidad Diego Portales (Chile).
+\item[2025--] Investigador del Observatorio de Desigualdades. Universidad Diego Portales (Chile).
+\item[2024--] Profesor de la Institución Universitaria Digital de Antioquia (Colombia).
+\end{cvlista}
+
+\section{Campos de interés}
+Política comparada; elecciones; partidos políticos; comportamiento político-electoral; democracias; desigualdades.
+
+\section{Educación}
+\begin{cvlista}
+\item[2025--] Doctorado. Universidad de Leiden (Países Bajos) y Universidad Diego Portales (Chile). Tesis: «Cuando la derecha apoya la redistribución: adaptación estratégica frente a las desigualdades en los partidos políticos de derecha en América Latina».
+\item[2024] Magíster (MRes) en Política Comparada. FLACSO Ecuador. Tesis distinguida: «Análisis de los factores contextuales que influyen en el comportamiento electoral de colombianos y ecuatorianos en el exterior (2009--2022)».
+\item[2020] Politólogo. Universidad Pontificia Bolivariana (Medellín, Colombia). Prácticas: asistente de investigación en la Universidad de Medellín.
+\end{cvlista}
+
+\section{Publicaciones}
+\subsection{Artículos en revistas con arbitraje}
+\begin{cvlista}
+\item[En prensa] «Derechas subnacionales en América Latina: una agenda de investigación sobre ideologías, partidos, gobiernos y elecciones». \textit{Forum. Revista Departamento de Ciencia Política}. Con Felipe Murillo y Juan Federico Pino-Uribe.
+\item[2026] «¿Del estallido social a las elecciones presidenciales?: conflicto e inclusión programática en el apoyo de actores movilizados a coaliciones de izquierdas en Ecuador, Chile, Colombia y Perú (2021--2022)». \textit{Latin American Research Review}. Con Cristina Echeverri-Pineda y Juan Federico Pino-Uribe.
+\item[2026] «El impacto de la inseguridad ciudadana y la inmigración en el apoyo a la democracia: evidencia observacional en Ecuador (2020--2024)». \textit{Revista Migraciones}. Con Sebastián Umpierrez, Leticia Orcés y Alejandro García.
+\item[2025] «Democracia transnacional en Ecuador: el impacto del sufragio en el exterior y la representación migrante». \textit{Andamios}. Con Juan Federico Pino-Uribe.
+\item[2025] «Élites y criminalidad en Colombia: análisis desde el Informe de la Comisión de la Verdad». \textit{Historia y Comunicación Social}. Con Pedro Piedrahita, Mariana Duque y Camilo Serrano.
+\item[2025] «Promesas incumplidas de la democracia: secreto, representación y desigualdades». \textit{Desafíos}. Con Angélica Durán Martínez y Pedro Piedrahita.
+\item[2025] «Adopción de representación legislativa para ciudadanos en el exterior en sistemas electorales: Colombia (1991) y Ecuador (2008) en perspectiva comparada». \textit{Perfiles Latinoamericanos}.
+\item[2025] «Superando el sesgo estadocentrista en la investigación sobre el voto emigrante». \textit{REMHU: Revista Interdisciplinar da Mobilidade Humana}. Con Mateo Fierro, Pedro Piedrahita y Juan Federico Pino-Uribe.
+\item[2023] «Los Diálogos Regionales Vinculantes en el exterior y la ampliación de la ciudadanía: el caso de los migrantes colombianos en Quito». \textit{Reflexión Política}, 25(52).
+\item[2021] «La izquierda en Colombia. Un análisis del comportamiento electoral en el siglo XXI». \textit{Novum Jus}, 15(1), 41--68. Con Néstor Julián Restrepo e Illimani Patiño.
+\item[2021] «Análisis comparado de la votación de colombianos en Estados Unidos, España y Venezuela (2014 y 2018)». \textit{Nuevo Derecho}, 17(28), 1--14. Con Pedro Piedrahita-Bustamante.
+\item[2019] «Esmad, seguridad y posacuerdo: perspectivas sobre la protesta en Colombia». \textit{Ciencias Sociales y Educación}, 8(16), 73--89.
+\end{cvlista}
+
+\subsection{Capítulos de libro con revisión de pares}
+\begin{cvlista}
+\item[En prensa] «¿Partidismo, experiencia o confianza? Tipos de asesores de los diputados departamentales en Colombia». En \textit{Asambleas departamentales en Colombia: reflexiones teóricas y prácticas}. Editorial EAFIT y Colciencias. Con Ana María Restrepo.
+\item[2026] «Voto sin fronteras: análisis del sufragio extraterritorial y la representación migrante en Colombia, Ecuador y Perú». En \textit{Voto desde el extranjero 2024. Experiencias, aprendizajes y rutas de acción para futuros ejercicios democráticos}. Instituto Nacional Electoral de México (INE). Con Mariana Arzate y Mateo Fierro.
+\item[2023] «Desafíos a la democracia subnacional: amenazas de dominancia electoral en municipios y departamentos de Colombia en las elecciones locales y regionales de 2023». En \textit{Mapas y factores de riesgo electoral. Elecciones Autoridades Locales 2023}, 140--175. Misión de Observación Electoral de Colombia. Con Juan Federico Pino-Uribe, Juan Sebastián Pantoja y Anai Oñate.
+\end{cvlista}
+
+\subsection{Capítulos de libro sin revisión de pares}
+\begin{cvlista}
+\item[2026] «Elecciones locales colombianas en 2019 y cambios en el sistema político local en los Espacios Territoriales de Capacitación y Reincorporación (ETCR) en Antioquia». En \textit{Reflexiones desde la ciencia política. Interdisciplinariedad, profesionalización y búsqueda de identidad}. Editorial Universidad Nacional de Colombia. Con Cristina Echeverri-Pineda y Camilo Gómez.
+\end{cvlista}
+
+\subsection{Reseñas de libros en revistas indexadas}
+\begin{cvlista}
+\item[2026] \textit{The Recasting of the Latin American Right: Polarization and Conservative Reactions}, editado por André Borges, Ryan Lloyd y Gabriel Vommaro (Cambridge University Press, 2024). \textit{Colombia Internacional}.
+\item[2022] \textit{Los orígenes latinoamericanos de Podemos}. \textit{Revista Ecuatoriana de Ciencia Política}, 1(2).
+\item[2022] Francisco Gutiérrez Sanín (2020), \textit{¿Un nuevo ciclo de la guerra en Colombia?}. \textit{Forum. Revista Departamento de Ciencia Política}, (21), 306--309.
+\end{cvlista}
+
+\subsection{Otras publicaciones}
+\begin{cvlista}
+\item[2023] «“Lo que no cuesta, hagámoslo fiesta”: análisis sobre la explosión de partidos en Colombia (2021--2023)». \textit{Clivajes: Boletín de la Asociación Ecuatoriana de Ciencia Política}.
+\end{cvlista}
+
+\subsection{Artículos en proceso}
+\begin{cvlista}
+\item[En proceso] «Evitar el perro-gato: conceptualización y operacionalización de los giros políticos, giros ideológicos y castigos a los oficialismos en Latinoamérica». \textit{Colombia Internacional}. Con Javier Fernández Barrientos, María Teresa Valeria-Zambrano y Felipe Jaramillo-Marín.
+\item[En revisión] «Polarization, Inequality and Electoral Support for Personalism among Non-Resident Citizens». \textit{Political Behavior}. Con Sebastián Umpierrez, Juan Federico Pino-Uribe y Sergio Huertas-Hernández.
+\end{cvlista}
+
+\subsection{Documentos de trabajo}
+\begin{itemize}[leftmargin=1.2em,itemsep=0.35em]
+\item «Parties in Comparative Perspective: Database of Party Elites in Latin America». Con Gabriel Vommaro, Cristóbal Rovira Kaltwasser y Fabián Villalobos.
+\item «Can you recognize them by their syllabus? Analysis of introductory political science programs in the Andean region». Presentado en ACCPOL 2024. Con Felipe Murillo Carvajal y Sergio Huertas.
+\item «Orden en la lista, liderazgos y clientelismo: la competencia partidaria en Paraguay y Colombia (2006--2023)». Con Jesús Guzmán y Guzmán Ibarra.
+\end{itemize}
+
+\section{Experiencia docente}
+\subsection{Profesor (pregrado)}
+\begin{cvlista}
+\item[2025--26] Investigación aplicada. Institución Universitaria Digital de Antioquia.
+\item[2025] Investigación cualitativa: herramientas para proyectos sociales. Institución Universitaria Digital de Antioquia.
+\item[2024--26] Políticas públicas. Institución Universitaria Digital de Antioquia.
+\item[2024--25] Proyección social. Institución Universitaria Digital de Antioquia.
+\item[2024] Fundamentos de la investigación. Institución Universitaria Digital de Antioquia.
+\item[2024-2] Política comparada. Universidad Nacional de Colombia, Medellín.
+\item[2024-2] Pensamiento administrativo. Tecnológico de Antioquia.
+\item[2024-1] Política comparada; Psicología política; Taller de análisis político y campañas electorales; Expresión oral y escrita; Historia sociopolítica de América Latina. Universidad de Medellín.
+\end{cvlista}
+
+\subsection{Asistente de cátedra}
+\begin{cvlista}
+\item[2026] Economía política. Pregrado de Ciencia Política, Universidad Diego Portales. Profesor: Dr.\ Aldo Madariaga.
+\end{cvlista}
+
+\subsection{Gestión académica}
+\begin{cvlista}
+\item[2024] Coordinador de la Unidad de Organización Curricular (UOC) en Análisis Político y Proceso Electoral. Universidad de Medellín.
+\end{cvlista}
+
+\subsection{Dirección de tesis}
+\begin{cvlista}
+\item[2026] Juan José Londoño. «El derecho a consumir con tranquilidad. Análisis comparado de políticas de producción y consumo de cannabis recreativo en América Latina». Pregrado en Ciencia Política, Universidad de Medellín (trabajo distinguido).
+\item[2025] Juan Santiago Cárdenas. «Análisis comparado de las elecciones a Senado en Colombia (2018--2022)». Pregrado en Ciencia Política, Universidad de Medellín.
+\item[2023] Diana Andrade García. «Paramilitarismo en Colombia: evolución ideológica en la historia». Pregrado en Ciencia Política, Universidad de Medellín (trabajo distinguido).
+\end{cvlista}
+
+\subsection{Jurado de tesis}
+\begin{cvlista}
+\item[2025] Carlos Alberto Rivera España. Especialización en Política, Análisis de Redes y Big Data. FLACSO Ecuador.
+\item[2024] Diego Carvajal. Maestría en Política Comparada, FLACSO Ecuador. Laura Donado. Pregrado en Ciencia Política, Universidad de Medellín.
+\item[2023] Valentina Grajales Sierra y Juan José Rincón. Pregrado en Ciencia Política, Universidad de Medellín.
+\end{cvlista}
+
+\section{Experiencia en investigación}
+\begin{cvlista}
+\item[2026] Asistente de investigación. Proyecto «La ampliación de las políticas sociales en los gobiernos de centro-derecha». Investigadora principal: Dra.\ Rossana Castiglioni.
+\end{cvlista}
+
+\section{Becas, subvenciones y premios}
+\begin{cvlista}
+\item[2026] Beca de Doctorado Nacional. Agencia Nacional de Investigación y Desarrollo, ANID (Chile).
+\item[2026] Beca interna de doctorado. Universidad Diego Portales (Chile).
+\item[2026] Beca de apoyo a viajes. Vicerrectoría de Investigación e Innovación, Universidad Diego Portales.
+\item[2025] Beca interna de doctorado. Universidad Diego Portales (Chile).
+\item[2023] LASA Congress Travel Fund (Canadá).
+\item[2022] Beca para el financiamiento de tesis de maestría. FLACSO Ecuador.
+\item[2021] Beca de excelencia académica para la Maestría en Política Comparada. FLACSO Ecuador.
+\end{cvlista}
+
+\section{Ponencias}
+\subsection{Ponente invitado}
+\begin{cvlista}
+\item[2025] CALAS -- Plataforma para el Diálogo, FLACSO Ecuador. «¿Cómo perciben las ultraderechas las desigualdades en América Latina y Europa?».
+\item[2025] Workshop de la Asociación Ecuatoriana de Ciencia Política, Universidad San Francisco de Quito. «¿Por sus lecturas los conocerás? Análisis de los programas de introducción a la Ciencia Política en América Latina».
+\item[2024] CALAS -- Plataforma para el Diálogo, Universidad Nacional de San Martín (Argentina). «Mediaciones entre el Estado colombiano y los migrantes: mecanismos de participación y representación en las políticas públicas».
+\end{cvlista}
+
+\subsection{Congresos, conferencias y seminarios}
+\begin{cvlista}
+\item[2026] II Jornada Nacional de Doctorados en Ciencias Sociales. Temuco, Chile.
+\item[2026] XIII Congreso de la Asociación Latinoamericana de Ciencia Política (ALACIP). Buenos Aires. «Élites partidistas en América Latina»; «Construcción de un partido cristiano de derecha en el exterior».
+\item[2025] Latin American Political Methodology Meeting (LAPolMeth). Asistente. Viña del Mar, Chile.
+\item[2025] XI Congreso Chileno de Ciencia Política. Talca, Chile. Tres ponencias: ultraderechas y desigualdades; competencia partidaria en Paraguay y Colombia; programas de introducción a la Ciencia Política.
+\item[2025] VI Jornada de Investigadoras/es Jóvenes en Temáticas de Desigualdad y Cohesión Social, Observatorio de Desigualdades. Santiago, Chile.
+\item[2024] VIII Congreso Nacional de Ciencia Política (ACCPOL). Popayán, Colombia. Tres ponencias.
+\item[2024] Latin American Studies Association (LASA). Bogotá, Colombia.
+\item[2023] 27th World Congress of Political Science (IPSA). Buenos Aires, Argentina. Dos ponencias.
+\item[2023] Latin American Studies Association (LASA). Vancouver, Canadá.
+\item[2022] III Congreso Ecuatoriano de Ciencia Política. Quito, Ecuador.
+\item[2018] V Congreso Nacional de Ciencia Política. Medellín, Colombia.
+\item[2018] II Encuentro Internacional de Ciencia Política. Popayán, Colombia.
+\item[2018] 8.ª Conferencia Latinoamericana y Caribeña de Ciencias Sociales (CLACSO). Buenos Aires, Argentina.
+\end{cvlista}
+
+\section{Formación complementaria}
+\begin{cvlista}
+\item[2026] Escuela de Métodos, Universidad Católica del Uruguay: modelos categóricos de elección y de conteo; métodos experimentales en las ciencias del comportamiento.
+\item[2026] Escuela de Verano de Métodos Avanzados de Investigación, UDP: causalidad en estudios de caso y \textit{process tracing}; experimentos e inferencia causal.
+\item[2025] Diplomado en Docencia Universitaria. IU Digital de Antioquia.
+\item[2025] I Escuela para Investigadores Jóvenes en Desigualdad y Cohesión Social, UDP: métodos mixtos; desigualdad económica; análisis de correspondencias múltiples.
+\item[2022--24] Cursos en FLACSO Ecuador: método histórico y mecanismos causales; Tidyverse de R; Atlas.ti; experimentos e inferencia causal.
+\end{cvlista}
+
+\section{Experiencia profesional}
+\begin{cvlista}
+\item[2026] Instructor de la escuela de liderazgo en democracia. Bancolombia y Universidad EAFIT.
+\item[2017--] Subdirector y miembro del comité editorial de Alponiente.com.
+\item[2023] Profesional de apoyo metodológico. Alcaldía de Medellín -- Universidad Nacional de Colombia.
+\item[2021] Profesional de relacionamiento estratégico con actores territoriales. Alcaldía de Medellín -- Universidad de Antioquia.
+\item[2021] Profesional de apoyo. Alcaldía de Medellín -- Institución Universitaria ITM.
+\item[2020--21] \textit{Community manager}. Pastoral Social -- Cáritas Diocesanas.
+\end{cvlista}
+
+\section{Servicio a la profesión}
+\begin{cvlista}
+\item[2024--] Evaluador del concurso de becas de tesis, FLACSO Ecuador.
+\item[2018--] Miembro asesor de Es de Politólogos.
+\end{cvlista}
+\textbf{Evaluador para revistas:} \textit{Colombia Internacional}; \textit{Revista Uruguaya de Ciencia Política}; \textit{Izquierdas}; \textit{Historia y Comunicación Social}; \textit{Ciencias Sociales y Educación}; \textit{Democracias}; \textit{Co-herencia}.
+
+\section{Habilidades y membresías}
+\textbf{Software:} Stata (avanzado), R (avanzado), Atlas.ti (avanzado), fs/QCA (básico).\\
+\textbf{Idiomas:} español (nativo), inglés (bueno).\\
+\textbf{Membresías:} IPSA; LASA; ALACIP; GIPSAL; ACCPOL; AECIP.
+
+\section{Referencias}
+\begin{itemize}[leftmargin=1.2em,itemsep=0.2em]
+\item Rossana Castiglioni. Profesora titular, Escuela de Ciencia Política, Universidad Diego Portales. \href{mailto:rossana.castiglioni@udp.cl}{rossana.castiglioni@udp.cl}
+\item Juan Federico Pino Uribe. Profesor titular, Departamento de Estudios Políticos, FLACSO Ecuador. \href{mailto:jfpinofl@flacso.edu.ec}{jfpinofl@flacso.edu.ec}
+\item Cristina Echeverri Pineda. Profesora, Departamento de Ciencia Política, Universidad Nacional de Colombia. \href{mailto:cechevep@unal.edu.co}{cechevep@unal.edu.co}
+\item Gabriel Vommaro. Director, Maestría en Sociología Política, Universidad Nacional de General San Martín. \href{mailto:gvommaro@unsam.edu.ar}{gvommaro@unsam.edu.ar}
+\item Rafael Piñeiro. Profesor titular, Departamento de Ciencias Sociales, Universidad Católica del Uruguay. \href{mailto:rafael.pineiro@ucu.edu.uy}{rafael.pineiro@ucu.edu.uy}
+\end{itemize}
+
+\end{document}

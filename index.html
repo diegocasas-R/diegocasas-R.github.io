@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diego Casas-Ramírez</title>
+<meta name="claude:search" content="Borrador de página web académica personal para un estudiante de doctorado, en español. Tiene una ficha lateral con foto y enlaces, y secciones de presentación, investigación, docencia, prensa y CV. Estilo sobrio de revista académica, similar a las plantillas AcademicPages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, sereno, legible; un sitio que un colega, un estudiante o un periodista entienden en segundos.
+   IDEA: la página de presentación de un artículo de revista: autor en el margen, texto en una columna.
+   PICTURE: ficha del autor con retrato grande y enlaces, fija al costado en pantallas amplias.
+   COLOUR and TYPE: blanco, tinta casi negra, ultramar como único acento; Spectral para títulos, Inter para texto.
+   LAYOUT: barra superior con secciones; dos columnas (ficha + contenido) que se apilan en el móvil. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--soft:light-dark(#5b5f6b,#a4a7b6);
+--line:light-dark(#e3e4ea,#262838);--acc:light-dark(#1d2bd8,#8f9bff);--tint:light-dark(#f4f5fb,#151729)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:500;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,40px);margin-bottom:22px}
+h3{font-size:21px;margin-bottom:4px}
+.note{background:var(--tint);border-bottom:1px solid var(--line);font-size:13.5px;color:var(--soft);text-align:center;padding:8px 16px}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:auto;display:flex;align-items:center;gap:24px;padding:0 max(5vw,16px);min-height:60px;flex-wrap:wrap}
+.brand{font-family:Spectral,serif;font-size:20px;font-weight:600;color:var(--ink);text-decoration:none;margin-right:auto}
+nav.scroll{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px}
+nav a:hover,nav a.on{color:var(--acc);background:var(--tint)}
+.wrap{max-width:1240px;margin:auto;display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(32px,5vw,80px);padding:clamp(28px,4vw,64px) max(5vw,16px)}
+aside .card{position:sticky;top:92px}
+.portrait{aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:var(--tint);border:1px solid var(--line)}
+.portrait svg{width:100%;height:100%;display:block}
+aside h1{font-size:clamp(32px,3.4vw,42px);margin:20px 0 6px}
+.role{color:var(--soft);margin:0 0 4px}
+.links{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:2px}
+.links a{display:flex;align-items:center;gap:10px;min-height:40px;text-decoration:none;color:var(--ink);font-size:15px}
+.links a:hover{color:var(--acc)}
+.links svg{width:18px;height:18px;flex:none;color:var(--acc)}
+section{padding-bottom:clamp(40px,6vw,72px);margin-bottom:clamp(40px,6vw,72px);border-bottom:1px solid var(--line)}
+section:last-child{border:0;margin:0}
+.lead{font-family:Spectral,serif;font-size:clamp(21px,2.2vw,25px);line-height:1.45;margin:0 0 20px}
+.prose p{max-width:68ch;margin:0 0 16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:14px}
+.news{margin-top:28px;border-left:2px solid var(--acc);padding-left:18px}
+.news p{margin:0 0 8px;max-width:68ch}.news b{font-weight:600}
+.sub{font:600 15px/1 Inter,sans-serif;color:var(--soft);margin:34px 0 14px}
+.pub{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.pub .yr{font-family:Spectral,serif;font-size:18px;line-height:1.3;color:var(--soft)}
+.pub h3{font-size:19px}
+.pub p{margin:2px 0;font-size:15px;color:var(--soft)}
+.pub .acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px;font-size:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.box{border:1px solid var(--line);border-radius:10px;padding:20px}
+.box p{margin:4px 0 0;font-size:15px;color:var(--soft)}
+.press{background:var(--tint);border-radius:12px;padding:clamp(20px,3vw,32px);margin-bottom:24px}
+.press p{margin:0 0 10px;max-width:68ch}
+.media{list-style:none;padding:0;margin:0}
+.media li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.media time{color:var(--soft);font-size:14px;white-space:nowrap}
+.media span{display:block;color:var(--soft);font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:8px;background:var(--acc);color:#fff;text-decoration:none;font-weight:500}
+:root[data-theme=dark] .btn{color:#0d0e18}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{color:#0d0e18}}
+.btn.ghost{background:none;color:var(--acc);border:1px solid var(--acc)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer div{max-width:1240px;margin:auto;padding:24px max(5vw,16px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){
+ .wrap{grid-template-columns:minmax(0,1fr)}
+ aside .card{position:static;display:grid;grid-template-columns:160px minmax(0,1fr);gap:20px;align-items:start}
+ aside h1{margin-top:0}
+}
+@media(max-width:600px){
+ .bar{padding-block:8px;gap:4px}
+ nav.scroll{width:100%;margin-inline:-12px}
+ aside .card{grid-template-columns:110px minmax(0,1fr)}
+ .links{grid-column:1/-1}
+ .media li,.pub{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="bar">
+  <a class="brand" href="#inicio">Diego Casas-Ramírez</a>
+  <nav class="scroll" aria-label="Secciones">
+   <a href="#inicio">Inicio</a>
+   <a href="#investigacion">Investigación</a>
+   <a href="#docencia">Docencia</a>
+   <a href="#prensa">Prensa</a>
+   <a href="#cv">CV</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+ <aside>
+  <div class="card">
+   <div class="portrait"><img src="foto.jpg" alt="Foto de Diego Alejandro Casas-Ramírez" width="640" height="800" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+   <div>
+    <h1>Diego Alejandro Casas-Ramírez</h1>
+    <p class="role">Doctorando, Universidad de Leiden y Universidad Diego Portales</p>
+    <p class="role">Investigador, Observatorio de Desigualdades UDP</p>
+    <p class="role">Santiago, Chile</p>
+    <ul class="links">
+     <li><a href="mailto:diego.casas@mail.udp.cl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>diego.casas (arroba) mail.udp.cl</a></li>
+     <li><a href="https://scholar.google.es/citations?user=0y1VVCcAAAAJ"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6 9.2V16c0 2 2.7 4 6 4s6-2 6-4v-3.8l-6 3.3-6-3.3z"/></svg>Google Scholar</a></li>
+     <li><a href="https://orcid.org/0000-0001-6414-364X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 8v8M12 8h2a4 4 0 0 1 0 8h-2z"/></svg>ORCID</a></li>
+     <li><a href="https://www.linkedin.com/in/diego-alejandro-casas-ram%C3%ADrez-8818671a8/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a></li>
+     <li><a href="https://www.researchgate.net/profile/Diego-Alejandro-Casas-Ramirez"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 17V8h3a2.5 2.5 0 0 1 0 5H8m3 0 3 4"/></svg>ResearchGate</a></li>
+    </ul>
+   </div>
+  </div>
+ </aside>
+
+ <div>
+  <section id="inicio" class="prose">
+   <h2>Sobre mí</h2>
+   <p class="lead">Soy estudiante doctoral en cotutela entre la Universidad de Leiden y la Universidad Diego Portales.</p>
+   <p>Mis intereses de investigación giran en torno a la política comparada, con un interés regional en Latinoamérica, especialmente en el Cono Sur y la Región Andina. Mis trabajos abordan tres líneas: la relación entre partidos políticos y desigualdades; la forma en que la democracia y las instituciones incorporan a los ciudadanos en el exterior, y las élites políticas y las estructuras partidistas. Mis trabajos sobre estos temas han sido publicados en revistas como <i>Latin American Research Review</i> y <i>Perfiles Latinoamericanos</i>, y en capítulos de libros editados por el Instituto Nacional Electoral de México y la Misión de Observación Electoral de Colombia.</p>
+   <p>Estudié Ciencia Política y tengo una maestría en Política Comparada por FLACSO Ecuador. He sido profesor de la Universidad Nacional de Colombia, la Universidad de Medellín y la IU Digital de Antioquia. Actualmente soy becario doctoral de la ANID-Chile e investigador del Observatorio de Desigualdades de la UDP.</p>
+   <ul class="tags"><li>Política comparada</li><li>Partidos y desigualdades</li><li>Derechas en América Latina</li><li>Voto y representación en el exterior</li><li>Élites políticas</li><li>Estructuras partidistas</li><li>Cono Sur y Región Andina</li></ul>
+   <div class="news">
+    <p class="sub" style="margin-top:0">Novedades</p>
+    <p><b>2026</b> · Artículo publicado en <i>Latin American Research Review</i> sobre el apoyo de actores movilizados a coaliciones de izquierda en Ecuador, Chile, Colombia y Perú.</p>
+    <p><b>2026</b> · Recibí la Beca de Doctorado Nacional de ANID (Chile).</p>
+    <p><b>2026</b> · Presenté dos ponencias en el XIII Congreso de ALACIP en Buenos Aires.</p>
+    <p><b>2026</b> · Capítulo sobre voto extraterritorial en Colombia, Ecuador y Perú publicado por el Instituto Nacional Electoral de México.</p>
+   </div>
+  </section>
+
+  <section id="investigacion">
+   <h2>Investigación</h2>
+   <p class="sub" style="margin-top:0">Artículos en revistas arbitradas</p>
+   <div id="pubs"></div>
+   <p class="sub">Capítulos de libro</p>
+   <div id="caps"></div>
+   <p class="sub">Trabajos en curso y documentos de trabajo</p>
+   <div id="wip"></div>
+  </section>
+
+  <section id="docencia">
+   <h2>Docencia</h2>
+   <div class="prose"><p>Actualmente soy profesor de la IU Digital de Antioquia. He sido profesor de la Universidad Nacional de Colombia y de la Universidad de Medellín, y en 2026 fui asistente de cátedra de Economía Política en la UDP. He dirigido tres tesis de pregrado, dos de ellas distinguidas, y he sido jurado de tesis de pregrado, especialización y maestría.</p></div>
+   <div class="grid2" id="cursos"></div>
+  </section>
+
+  <section id="prensa">
+   <h2>Prensa y medios</h2>
+   <div class="press">
+    <p><b>Para periodistas.</b> Puedo comentar sobre elecciones y partidos en Colombia, Ecuador y Chile, el avance de las derechas, la izquierda latinoamericana y el voto de los migrantes. Atiendo entrevistas en español e inglés. Desde 2017 soy subdirector y miembro del comité editorial del medio Alponiente.com.</p>
+    <p>Escríbeme a <b>diego.casas (arroba) mail.udp.cl</b> .</p>
+    <div class="row"><a class="btn" href="#contacto">Contacto para prensa</a></div>
+   </div>
+   <p class="sub">Apariciones en medios</p>
+   <ul class="media" id="media"></ul>
+  </section>
+
+  <section id="cv">
+   <h2>CV</h2>
+   <div class="prose"><p>Mi currículum completo incluye formación, publicaciones, becas, presentaciones y experiencia docente.</p></div>
+   <div class="grid2" style="margin-top:18px">
+    <div class="box"><h3>Formación</h3><p>Doctorado, Universidad de Leiden y Universidad Diego Portales, 2025–<br>Maestría de Investigación en Política Comparada, FLACSO Ecuador, 2024 (tesis distinguida)<br>Ciencia Política, Universidad Pontificia Bolivariana, 2020</p></div>
+    <div class="box"><h3>Becas y premios</h3><p>Beca de Doctorado Nacional, ANID, 2026<br>Beca interna de doctorado, UDP, 2025 y 2026<br>Beca de apoyo a viajes, UDP, 2026<br>LASA Congress Travel Fund, 2023<br>Becas de tesis y de excelencia, FLACSO, 2021–2022</p></div>
+    <div class="box"><h3>Asociaciones</h3><p>IPSA · LASA · ALACIP · GIPSAL · ACCPOL · AECIP</p></div>
+    <div class="box"><h3>Evaluador para revistas</h3><p><i>Colombia Internacional</i> · <i>Revista Uruguaya de Ciencia Política</i> · <i>Izquierdas</i> · <i>Historia y Comunicación Social</i> · <i>Ciencias Sociales y Educación</i> · <i>Democracias</i> · <i>Co-herencia</i></p></div>
+   </div>
+   <div class="row"><a class="btn" href="cv-es.pdf">CV en español (PDF)</a><a class="btn ghost" href="cv-en.pdf">CV in English (PDF)</a></div>
+  </section>
+
+  <section id="contacto" class="prose">
+   <h2>Contacto</h2>
+   <p>La forma más rápida de contactarme es por correo: <b>diego.casas (arroba) mail.udp.cl</b> o <b>casasramirezda (arroba) vuw.leidenuniv.nl</b>.</p>
+   <p>Universidad Diego Portales, Ejército 260, Santiago, Chile.</p>
+  </section>
+ </div>
+</main>
+
+<footer><div><span>© 2026 Diego Alejandro Casas-Ramírez</span><span>Última actualización: diciembre de 2026</span></div></footer>
+
+<script>
+{
+const C="Diego Alejandro Casas-Ramírez";
+const pubs=[
+ {y:"En prensa",t:"Derechas subnacionales en América Latina: una agenda de investigación sobre ideologías, partidos, gobiernos y elecciones",a:"Con Felipe Murillo y Juan Federico Pino-Uribe",j:"Forum. Revista Departamento de Ciencia Política"},
+ {y:2026,t:"¿Del estallido social a las elecciones presidenciales? Conflicto e inclusión programática en el apoyo de actores movilizados a coaliciones de izquierdas en Ecuador, Chile, Colombia y Perú (2021–2022)",a:"Con Cristina Echeverri-Pineda y Juan Federico Pino-Uribe",j:"Latin American Research Review"},
+ {y:2026,t:"El impacto de la inseguridad ciudadana y la inmigración en el apoyo a la democracia: evidencia observacional en Ecuador (2020–2024)",a:"Con Sebastián Umpierrez, Leticia Orcés y Alejandro García",j:"Revista Migraciones"},
+ {y:2025,t:"Democracia transnacional en Ecuador: el impacto del sufragio en el exterior y la representación migrante",a:"Con Juan Federico Pino-Uribe",j:"Andamios"},
+ {y:2025,t:"Élites y criminalidad en Colombia: análisis desde el Informe de la Comisión de la Verdad",a:"Con Pedro Piedrahita, Mariana Duque y Camilo Serrano",j:"Historia y Comunicación Social"},
+ {y:2025,t:"Promesas incumplidas de la democracia: secreto, representación y desigualdades",a:"Con Angélica Durán Martínez y Pedro Piedrahita",j:"Desafíos"},
+ {y:2025,t:"Adopción de representación legislativa para ciudadanos en el exterior en sistemas electorales: Colombia (1991) y Ecuador (2008) en perspectiva comparada",a:C,j:"Perfiles Latinoamericanos"},
+ {y:2025,t:"Superando el sesgo estadocentrista en la investigación sobre el voto emigrante",a:"Con Mateo Fierro, Pedro Piedrahita y Juan Federico Pino-Uribe",j:"REMHU: Revista Interdisciplinar da Mobilidade Humana"},
+ {y:2023,t:"Los Diálogos Regionales Vinculantes en el exterior y la ampliación de la ciudadanía: el caso de los migrantes colombianos en Quito",a:C,j:"Reflexión Política 25(52)"},
+ {y:2021,t:"La izquierda en Colombia. Un análisis del comportamiento electoral en el siglo XXI",a:"Con Néstor Julián Restrepo e Illimani Patiño",j:"Novum Jus 15(1): 41–68"},
+ {y:2021,t:"Análisis comparado de la votación de colombianos en Estados Unidos, España y Venezuela (2014 y 2018)",a:"Con Pedro Piedrahita-Bustamante",j:"Nuevo Derecho 17(28): 1–14"},
+ {y:2019,t:"Esmad, seguridad y posacuerdo: perspectivas sobre la protesta en Colombia",a:C,j:"Ciencias Sociales y Educación 8(16): 73–89"}
+];
+const caps=[
+ {y:"En prensa",t:"¿Partidismo, experiencia o confianza? Tipos de asesores de los diputados departamentales en Colombia",a:"Con Ana María Restrepo",j:"En Asambleas departamentales en Colombia. Editorial EAFIT"},
+ {y:2026,t:"Voto sin fronteras: análisis del sufragio extraterritorial y la representación migrante en Colombia, Ecuador y Perú",a:"Con Mariana Arzate y Mateo Fierro",j:"En Voto desde el extranjero 2024. Instituto Nacional Electoral de México"},
+ {y:2026,t:"Elecciones locales colombianas en 2019 y cambios en el sistema político local en los ETCR de Antioquia",a:"Con Cristina Echeverri-Pineda y Camilo Gómez",j:"En Reflexiones desde la ciencia política. Editorial Universidad Nacional de Colombia"},
+ {y:2023,t:"Desafíos a la democracia subnacional: amenazas de dominancia electoral en municipios y departamentos de Colombia en las elecciones de 2023",a:"Con Juan Federico Pino-Uribe, Juan Sebastián Pantoja y Anai Oñate",j:"En Mapas y factores de riesgo electoral. Misión de Observación Electoral"}
+];
+const wip=[
+ {y:"",t:"Polarization, Inequality and Electoral Support for Personalism among Non-Resident Citizens",a:"Con Sebastián Umpierrez, Juan Federico Pino-Uribe y Sergio Huertas-Hernández",j:"En evaluación, Political Behavior"},
+ {y:"",t:"Evitar el perro-gato: conceptualización y operacionalización de los giros políticos, giros ideológicos y castigos a los oficialismos en Latinoamérica",a:"Con Javier Fernández Barrientos, María Teresa Valeria-Zambrano y Felipe Jaramillo-Marín",j:"En proceso, Colombia Internacional"},
+ {y:"",t:"Parties in Comparative Perspective: Database of Party Elites in Latin America",a:"Con Gabriel Vommaro, Cristóbal Rovira Kaltwasser y Fabián Villalobos",j:"Documento de trabajo"},
+ {y:"",t:"Orden en la lista, liderazgos y clientelismo: la competencia partidaria en Paraguay y Colombia (2006–2023)",a:"Con Jesús Guzmán y Guzmán Ibarra",j:"Documento de trabajo"},
+ {y:"",t:"Can you recognize them by their syllabus? Analysis of introductory political science programs in the Andean region",a:"Con Felipe Murillo Carvajal y Sergio Huertas",j:"Documento de trabajo"}
+];
+const cursos=[
+ {t:"Economía política",r:"Asistente de cátedra · Universidad Diego Portales · 2026",d:"Pregrado en Ciencia Política, con el profesor Aldo Madariaga."},
+ {t:"Investigación aplicada",r:"IU Digital de Antioquia · actualmente",d:"Diseño y desarrollo de proyectos de investigación."},
+ {t:"Políticas públicas",r:"IU Digital de Antioquia · actualmente",d:"Diseño y análisis de políticas públicas."},
+ {t:"Política comparada",r:"Universidad Nacional de Colombia y Universidad de Medellín · 2024",d:"Regímenes, partidos y sistemas electorales en perspectiva comparada."},
+ {t:"Psicología política",r:"Universidad de Medellín · 2024",d:"Actitudes, identidades y comportamiento político."},
+ {t:"Taller de análisis político y campañas electorales",r:"Universidad de Medellín · 2024",d:"Herramientas aplicadas para el análisis de coyuntura y campañas."},
+ {t:"Historia sociopolítica de América Latina",r:"Universidad de Medellín · 2024",d:"Procesos políticos y sociales de la región."},
+ {t:"Investigación cualitativa y fundamentos de investigación",r:"Institución Universitaria Digital de Antioquia · 2024–2025",d:"Herramientas cualitativas para proyectos sociales."}
+];
+const media=[
+ {d:"Desde 2017",t:"Subdirector y miembro del comité editorial",m:"Alponiente.com"},
+ {d:"2026",t:"Instructor de la escuela de liderazgo en democracia",m:"Bancolombia y Universidad EAFIT"}
+];
+const row=p=>`<div class="pub"><div class="yr">${p.y}</div><div><h3>${p.t}</h3><p>${p.a}. <i>${p.j}</i>.</p></div></div>`;
+document.getElementById('pubs').innerHTML=pubs.map(row).join('');
+document.getElementById('caps').innerHTML=caps.map(row).join('');
+document.getElementById('wip').innerHTML=wip.map(row).join('');
+document.getElementById('cursos').innerHTML=cursos.map(c=>`<div class="box"><h3>${c.t}</h3><p>${c.r}</p><p>${c.d}</p></div>`).join('');
+document.getElementById('media').innerHTML=media.map(m=>`<li><time>${m.d}</time><div>${m.t}<span>${m.m}</span></div></li>`).join('');
+const links=[...document.querySelectorAll('nav a')];
+const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))},{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>spy.observe(s));
+}
+</script>
+</body>
+</html>
