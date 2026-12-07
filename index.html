@@ -145,6 +145,8 @@ footer div{max-width:1240px;margin:auto;padding:24px max(5vw,16px);display:flex;
    <div id="pubs"></div>
    <p class="sub">Capítulos de libro</p>
    <div id="caps"></div>
+   <p class="sub">Reseñas de libros</p>
+   <div id="res"></div>
    <p class="sub">Trabajos en curso y documentos de trabajo</p>
    <div id="wip"></div>
   </section>
@@ -193,22 +195,27 @@ const C="Diego Alejandro Casas-Ramírez";
 const pubs=[
  {y:"En prensa",t:"Derechas subnacionales en América Latina: una agenda de investigación sobre ideologías, partidos, gobiernos y elecciones",a:"Con Felipe Murillo y Juan Federico Pino-Uribe",j:"Forum. Revista Departamento de Ciencia Política"},
  {y:2026,t:"¿Del estallido social a las elecciones presidenciales? Conflicto e inclusión programática en el apoyo de actores movilizados a coaliciones de izquierdas en Ecuador, Chile, Colombia y Perú (2021–2022)",a:"Con Cristina Echeverri-Pineda y Juan Federico Pino-Uribe",j:"Latin American Research Review",u:"https://www.cambridge.org/core/journals/latin-american-research-review/article/del-estallido-social-a-las-elecciones-presidenciales-conflicto-e-inclusion-programatica-en-el-apoyo-de-actores-movilizados-a-coaliciones-de-izquierdas-en-ecuador-chile-colombia-y-peru-20212022/CE71E8D1ACEBCA01099035F703956C8D"},
- {y:2026,t:"El impacto de la inseguridad ciudadana y la inmigración en el apoyo a la democracia: evidencia observacional en Ecuador (2020–2024)",a:"Con Sebastián Umpierrez, Leticia Orcés y Alejandro García",j:"Revista Migraciones"},
- {y:2025,t:"Democracia transnacional en Ecuador: el impacto del sufragio en el exterior y la representación migrante",a:"Con Juan Federico Pino-Uribe",j:"Andamios"},
- {y:2025,t:"Élites y criminalidad en Colombia: análisis desde el Informe de la Comisión de la Verdad",a:"Con Pedro Piedrahita, Mariana Duque y Camilo Serrano",j:"Historia y Comunicación Social"},
- {y:2025,t:"Promesas incumplidas de la democracia: secreto, representación y desigualdades",a:"Con Angélica Durán Martínez y Pedro Piedrahita",j:"Desafíos"},
+ {y:2026,t:"El impacto de la inseguridad ciudadana y la inmigración en el apoyo a la democracia: evidencia observacional en Ecuador (2020–2024)",a:"Con Sebastián Umpierrez, Leticia Orcés y Alejandro García",j:"Revista Migraciones",u:"https://revistas.comillas.edu/revistamigraciones/article/view/23031"},
+ {y:2025,t:"Democracia transnacional en Ecuador: el impacto del sufragio en el exterior y la representación migrante",a:"Con Juan Federico Pino-Uribe",j:"Andamios",u:"https://andamios.uacm.edu.mx/index.php/andamios/article/view/1230"},
+ {y:2025,t:"Élites y criminalidad en Colombia: análisis desde el Informe de la Comisión de la Verdad",a:"Con Pedro Piedrahita, Mariana Duque y Camilo Serrano",j:"Historia y Comunicación Social",u:"https://revistas.ucm.es/index.php/HICS/article/view/105877"},
+ {y:2025,t:"Promesas incumplidas de la democracia: secreto, representación y desigualdades",a:"Con Angélica Durán Martínez y Pedro Piedrahita",j:"Desafíos 37(1)",u:"https://doi.org/10.12804/revistas.urosario.edu.co/desafios/a.15285"},
  {y:2025,t:"Adopción de representación legislativa para ciudadanos en el exterior en sistemas electorales: Colombia (1991) y Ecuador (2008) en perspectiva comparada",a:C,j:"Perfiles Latinoamericanos 33(65)",u:"https://doi.org/10.18504/pl3365-009-2025"},
- {y:2025,t:"Superando el sesgo estadocentrista en la investigación sobre el voto emigrante",a:"Con Mateo Fierro, Pedro Piedrahita y Juan Federico Pino-Uribe",j:"REMHU: Revista Interdisciplinar da Mobilidade Humana"},
- {y:2023,t:"Los Diálogos Regionales Vinculantes en el exterior y la ampliación de la ciudadanía: el caso de los migrantes colombianos en Quito",a:C,j:"Reflexión Política 25(52)"},
- {y:2021,t:"La izquierda en Colombia. Un análisis del comportamiento electoral en el siglo XXI",a:"Con Néstor Julián Restrepo e Illimani Patiño",j:"Novum Jus 15(1): 41–68"},
- {y:2021,t:"Análisis comparado de la votación de colombianos en Estados Unidos, España y Venezuela (2014 y 2018)",a:"Con Pedro Piedrahita-Bustamante",j:"Nuevo Derecho 17(28): 1–14"},
- {y:2019,t:"Esmad, seguridad y posacuerdo: perspectivas sobre la protesta en Colombia",a:C,j:"Ciencias Sociales y Educación 8(16): 73–89"}
+ {y:2025,t:"Superando el sesgo estadocentrista en la investigación sobre el voto emigrante",a:"Con Mateo Fierro, Pedro Piedrahita y Juan Federico Pino-Uribe",j:"REMHU: Revista Interdisciplinar da Mobilidade Humana",u:"https://dialnet.unirioja.es/servlet/articulo?codigo=10250575"},
+ {y:2023,t:"Los Diálogos Regionales Vinculantes en el exterior y la ampliación de la ciudadanía: el caso de los migrantes colombianos en Quito",a:C,j:"Reflexión Política 25(52)",u:"https://doi.org/10.29375/01240781.4733"},
+ {y:2021,t:"La izquierda en Colombia. Un análisis del comportamiento electoral en el siglo XXI",a:"Con Néstor Julián Restrepo e Illimani Patiño",j:"Novum Jus 15(1): 41–68",u:"https://novumjus.ucatolica.edu.co/article/view/3457"},
+ {y:2021,t:"Análisis comparado de la votación de colombianos en Estados Unidos, España y Venezuela (2014 y 2018)",a:"Con Pedro Piedrahita-Bustamante",j:"Nuevo Derecho 17(28): 1–14",u:"https://revistas.iue.edu.co/index.php/nuevoderecho/article/view/1354"},
+ {y:2019,t:"Esmad, seguridad y posacuerdo: perspectivas sobre la protesta en Colombia",a:C,j:"Ciencias Sociales y Educación 8(16): 73–89",u:"https://revistas.udem.edu.co/index.php/Ciencias_Sociales/en/article/view/3352"}
 ];
 const caps=[
  {y:"En prensa",t:"¿Partidismo, experiencia o confianza? Tipos de asesores de los diputados departamentales en Colombia",a:"Con Ana María Restrepo",j:"En Asambleas departamentales en Colombia. Editorial EAFIT"},
  {y:2026,t:"Voto sin fronteras: análisis del sufragio extraterritorial y la representación migrante en Colombia, Ecuador y Perú",a:"Con Mariana Arzate y Mateo Fierro",j:"En Voto desde el extranjero 2024. Instituto Nacional Electoral de México",u:"https://centralelectoral.ine.mx/2026/11/30/analiza-libro-desafios-y-oportunidades-para-garantizar-derechos-politicos-de-mexicanas-y-mexicanos-en-el-extranjero/"},
  {y:2026,t:"Elecciones locales colombianas en 2019 y cambios en el sistema político local en los ETCR de Antioquia",a:"Con Cristina Echeverri-Pineda y Camilo Gómez",j:"En Reflexiones desde la ciencia política. Editorial Universidad Nacional de Colombia"},
  {y:2023,t:"Desafíos a la democracia subnacional: amenazas de dominancia electoral en municipios y departamentos de Colombia en las elecciones de 2023",a:"Con Juan Federico Pino-Uribe, Juan Sebastián Pantoja y Anai Oñate",j:"En Mapas y factores de riesgo electoral. Misión de Observación Electoral",u:"https://www.moe.org.co/wp-content/uploads/2023/09/2023__MRE-Elecciones-Autoridades-Locales-2023_DIGITAL.pdf"}
+];
+const res=[
+ {y:2026,t:"The Recasting of the Latin American Right: Polarization and Conservative Reactions, editado por André Borges, Ryan Lloyd y Gabriel Vommaro (Cambridge University Press, 2024)",a:C,j:"Colombia Internacional"},
+ {y:2022,t:"Los orígenes latinoamericanos de Podemos, coordinado por Manuel Alcántara Sáez y José Manuel Rivas Otero",a:C,j:"Revista Ecuatoriana de Ciencia Política 1(2)"},
+ {y:2022,t:"¿Un nuevo ciclo de la guerra en Colombia?, de Francisco Gutiérrez Sanín (2020)",a:C,j:"Forum. Revista Departamento de Ciencia Política (21): 306–309",u:"https://revistas.unal.edu.co/index.php/forum/article/view/93990"}
 ];
 const wip=[
  {y:"",t:"Polarization, Inequality and Electoral Support for Personalism among Non-Resident Citizens",a:"Con Sebastián Umpierrez, Juan Federico Pino-Uribe y Sergio Huertas-Hernández",j:"Documento de trabajo"},
@@ -230,6 +237,7 @@ const cursos=[
 const row=p=>`<div class="pub"><div class="yr">${p.y}</div><div><h3>${p.u?`<a href="${p.u}">${p.t}</a>`:p.t}</h3><p>${p.a}. <i>${p.j}</i>.</p></div></div>`;
 document.getElementById('pubs').innerHTML=pubs.map(row).join('');
 document.getElementById('caps').innerHTML=caps.map(row).join('');
+document.getElementById('res').innerHTML=res.map(row).join('');
 document.getElementById('wip').innerHTML=wip.map(row).join('');
 document.getElementById('cursos').innerHTML=cursos.map(c=>`<div class="box"><h3>${c.t}</h3><p>${c.r}</p><p>${c.d}</p></div>`).join('');
 const links=[...document.querySelectorAll('nav a')];

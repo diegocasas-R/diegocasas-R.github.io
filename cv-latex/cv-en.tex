@@ -1,0 +1,247 @@
+% =====================================================================
+%  CV of Diego Alejandro Casas-Ramírez (English)
+%  Cómo actualizarlo (igual que el CV en español):
+%   - Cada línea del CV es un comando \item[AÑO] Texto.
+%   - Copia una línea \item[...] and pégala arriba dentro de su sección.
+%   - Cambia la fecha en \actualizado.
+%   - Compila con pdfLaTeX (Overleaf) and sube el PDF a tu sitio como cv-en.pdf.
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{charter}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+% --- Colores and estilo -------------------------------------------------
+\definecolor{acento}{HTML}{1D2BD8}
+\definecolor{gris}{HTML}{5B5F6B}
+\newcommand{\actualizado}{December 2026}  % <-- change this date
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\color{gris}Diego Alejandro Casas-Ramírez · CV}
+\fancyfoot[R]{\small\color{gris}Updated: \actualizado\ · \thepage}
+
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries\color{acento}}{}{0pt}{}[\vspace{-0.6em}\color{acento}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{1.2em}{0.6em}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{0.8em}{0.3em}
+
+% Lista con el año a la izquierda
+\newenvironment{cvlista}
+  {\begin{description}[leftmargin=6.4em,labelwidth=5.8em,labelsep=0.6em,
+     itemsep=0.35em,parsep=0pt,font=\normalfont\color{gris}]}
+  {\end{description}}
+
+\begin{document}
+
+% --- Encabezado -------------------------------------------------------
+{\LARGE\bfseries Diego Alejandro Casas-Ramírez}\par
+\vspace{0.4em}
+{\color{gris}PhD Candidate · Leiden University and Universidad Diego Portales}\par
+\vspace{0.6em}
+\begin{tabular}{@{}l@{\hspace{2.5em}}l@{}}
+Email: \href{mailto:diego.casas@mail.udp.cl}{diego.casas@mail.udp.cl} & ORCID: \href{https://orcid.org/0000-0001-6414-364X}{0000-0001-6414-364X} \\
+\phantom{Email: }\href{mailto:casasramirezda@vuw.leidenuniv.nl}{casasramirezda@vuw.leidenuniv.nl} & \href{https://scholar.google.es/citations?user=0y1VVCcAAAAJ}{Google Scholar} \\
+Universidad Diego Portales, Ejército 260, Santiago, Chile & \\
+\end{tabular}
+
+\section{Current positions}
+\begin{cvlista}
+\item[2025--] PhD candidate, joint degree (cotutelle). Leiden University (Netherlands) and Universidad Diego Portales (Chile).
+\item[2025--] Researcher, Observatorio de Desigualdades (Inequality Observatory). Universidad Diego Portales (Chile).
+\item[2024--] Lecturer, Institución Universitaria Digital de Antioquia (Colombia).
+\end{cvlista}
+
+\section{Fields of interest}
+Comparative politics; elections; political parties; political and electoral behavior; democracies; inequalities.
+
+\section{Education}
+\begin{cvlista}
+\item[2025--] PhD. Leiden University (Netherlands) and Universidad Diego Portales (Chile). Dissertation: ``When the right supports redistribution: Electoral competition and strategic adaptation to inequalities among Latin American right-wing parties.'' Supervisors: Dr.\ Rossana Castiglioni and Dr.\ María Gabriela Palacio.
+\item[2024] MRes in Comparative Politics. FLACSO Ecuador. Thesis with distinction: ``Análisis de los factores contextuales que influyen en el comportamiento electoral de colombianos y ecuatorianos en el exterior (2009--2022)''.
+\item[2020] BA in Political Science. Universidad Pontificia Bolivariana (Medellín, Colombia). Internship: research assistant, Universidad de Medellín.
+\end{cvlista}
+
+\section{Publications}
+\subsection{Peer-reviewed journal articles}
+\begin{cvlista}
+\item[Forthcoming] ``Derechas subnacionales en América Latina: una agenda de investigación sobre ideologías, partidos, gobiernos y elecciones''. \textit{Forum. Revista Departamento de Ciencia Política}. With Felipe Murillo and Juan Federico Pino-Uribe.
+\item[2026] ``¿Del estallido social a las elecciones presidenciales?: conflicto e inclusión programática en el apoyo de actores movilizados a coaliciones de izquierdas en Ecuador, Chile, Colombia y Perú (2021--2022)''. \textit{Latin American Research Review}. With Cristina Echeverri-Pineda and Juan Federico Pino-Uribe.
+\item[2026] ``El impacto de la inseguridad ciudadana y la inmigración en el apoyo a la democracia: evidencia observacional en Ecuador (2020--2024)''. \textit{Revista Migraciones}. With Sebastián Umpierrez, Leticia Orcés and Alejandro García.
+\item[2025] ``Democracia transnacional en Ecuador: el impacto del sufragio en el exterior y la representación migrante''. \textit{Andamios}. With Juan Federico Pino-Uribe.
+\item[2025] ``Élites y criminalidad en Colombia: análisis desde el Informe de la Comisión de la Verdad''. \textit{Historia y Comunicación Social}. With Pedro Piedrahita, Mariana Duque and Camilo Serrano.
+\item[2025] ``Promesas incumplidas de la democracia: secreto, representación y desigualdades''. \textit{Desafíos}. With Angélica Durán Martínez and Pedro Piedrahita.
+\item[2025] ``Adopción de representación legislativa para ciudadanos en el exterior en sistemas electorales: Colombia (1991) y Ecuador (2008) en perspectiva comparada''. \textit{Perfiles Latinoamericanos}.
+\item[2025] ``Superando el sesgo estadocentrista en la investigación sobre el voto emigrante''. \textit{REMHU: Revista Interdisciplinar da Mobilidade Humana}. With Mateo Fierro, Pedro Piedrahita and Juan Federico Pino-Uribe.
+\item[2023] ``Los Diálogos Regionales Vinculantes en el exterior y la ampliación de la ciudadanía: el caso de los migrantes colombianos en Quito''. \textit{Reflexión Política}, 25(52).
+\item[2021] ``La izquierda en Colombia. Un análisis del comportamiento electoral en el siglo XXI''. \textit{Novum Jus}, 15(1), 41--68. With Néstor Julián Restrepo e Illimani Patiño.
+\item[2021] ``Análisis comparado de la votación de colombianos en Estados Unidos, España y Venezuela (2014 y 2018)''. \textit{Nuevo Derecho}, 17(28), 1--14. With Pedro Piedrahita-Bustamante.
+\item[2019] ``Esmad, seguridad y posacuerdo: perspectivas sobre la protesta en Colombia''. \textit{Ciencias Sociales y Educación}, 8(16), 73--89.
+\end{cvlista}
+
+\subsection{Peer-reviewed book chapters}
+\begin{cvlista}
+\item[Forthcoming] ``¿Partidismo, experiencia o confianza? Tipos de asesores de los diputados departamentales en Colombia''. In \textit{Asambleas departamentales en Colombia: reflexiones teóricas y prácticas}. Editorial EAFIT y Colciencias. With Ana María Restrepo.
+\item[2026] ``Voto sin fronteras: análisis del sufragio extraterritorial y la representación migrante en Colombia, Ecuador y Perú''. In \textit{Voto desde el extranjero 2024. Experiencias, aprendizajes y rutas de acción para futuros ejercicios democráticos}. Instituto Nacional Electoral de México (INE). With Mariana Arzate and Mateo Fierro.
+\item[2023] ``Desafíos a la democracia subnacional: amenazas de dominancia electoral en municipios y departamentos de Colombia en las elecciones locales y regionales de 2023''. In \textit{Mapas y factores de riesgo electoral. Elecciones Autoridades Locales 2023}, 140--175. Misión de Observación Electoral de Colombia. With Juan Federico Pino-Uribe, Juan Sebastián Pantoja and Anai Oñate.
+\end{cvlista}
+
+\subsection{Book chapters}
+\begin{cvlista}
+\item[2026] ``Elecciones locales colombianas en 2019 y cambios en el sistema político local en los Espacios Territoriales de Capacitación y Reincorporación (ETCR) en Antioquia''. In \textit{Reflexiones desde la ciencia política. Interdisciplinariedad, profesionalización y búsqueda de identidad}. Editorial Universidad Nacional de Colombia. With Cristina Echeverri-Pineda and Camilo Gómez.
+\end{cvlista}
+
+\subsection{Book reviews}
+\begin{cvlista}
+\item[2026] \textit{The Recasting of the Latin American Right: Polarization y Conservative Reactions}, edited by André Borges, Ryan Lloyd and Gabriel Vommaro (Cambridge University Press, 2024). \textit{Colombia Internacional}.
+\item[2022] \textit{Los orígenes latinoamericanos de Podemos}. \textit{Revista Ecuatoriana de Ciencia Política}, 1(2).
+\item[2022] Francisco Gutiérrez Sanín (2020), \textit{¿Un nuevo ciclo de la guerra en Colombia?}. \textit{Forum. Revista Departamento de Ciencia Política}, (21), 306--309.
+\end{cvlista}
+
+\subsection{Other publications}
+\begin{cvlista}
+\item[2023] ``“Lo que no cuesta, hagámoslo fiesta”: análisis sobre la explosión de partidos en Colombia (2021--2023)''. \textit{Clivajes: Boletín de la Asociación Ecuatoriana de Ciencia Política}.
+\end{cvlista}
+
+\subsection{Articles in progress}
+\begin{cvlista}
+\item[In progress] ``Evitar el perro-gato: conceptualización y operacionalización de los giros políticos, giros ideológicos y castigos a los oficialismos en Latinoamérica''. \textit{Colombia Internacional}. With Javier Fernández Barrientos, María Teresa Valeria-Zambrano and Felipe Jaramillo-Marín.
+\end{cvlista}
+
+\subsection{Working papers}
+\begin{itemize}[leftmargin=1.2em,itemsep=0.35em]
+\item ``Polarization, Inequality y Electoral Support for Personalism among Non-Resident Citizens''. With Sebastián Umpierrez, Juan Federico Pino-Uribe and Sergio Huertas-Hernández.
+\item ``Parties in Comparative Perspective: Database of Party Elites in Latin America''. With Gabriel Vommaro, Cristóbal Rovira Kaltwasser and Fabián Villalobos.
+\item ``Can you recognize them by their syllabus? Analysis of introductory political science programs in the Andean region''. Presented at ACCPOL 2024. With Felipe Murillo Carvajal and Sergio Huertas.
+\item ``Orden en la lista, liderazgos y clientelismo: la competencia partidaria en Paraguay y Colombia (2006--2023)''. With Jesús Guzmán and Guzmán Ibarra.
+\end{itemize}
+
+\section{Teaching experience}
+\subsection{Lecturer (undergraduate)}
+\begin{cvlista}
+\item[2025--26] Applied Research. Institución Universitaria Digital de Antioquia.
+\item[2025] Qualitative Research: Tools for Social Projects. Institución Universitaria Digital de Antioquia.
+\item[2024--26] Public Policy. Institución Universitaria Digital de Antioquia.
+\item[2024--25] Social Outreach. Institución Universitaria Digital de Antioquia.
+\item[2024] Foundations of Research. Institución Universitaria Digital de Antioquia.
+\item[2024-2] Comparative Politics. Universidad Nacional de Colombia, Medellín.
+\item[2024-2] Administrative Thought. Tecnológico de Antioquia.
+\item[2024-1] Comparative Politics; Political Psychology; Political Analysis and Electoral Campaigns; Oral and Written Expression; Sociopolitical History of Latin America. Universidad de Medellín.
+\end{cvlista}
+
+\subsection{Teaching assistant}
+\begin{cvlista}
+\item[2026] Political Economy. BA in Political Science, Universidad Diego Portales. Professor: Dr.\ Aldo Madariaga.
+\end{cvlista}
+
+\subsection{Academic administration}
+\begin{cvlista}
+\item[2024] Coordinator, Curricular Organization Unit (UOC) in Political Analysis and Electoral Processes. Universidad de Medellín.
+\end{cvlista}
+
+\subsection{Thesis supervision}
+\begin{cvlista}
+\item[2026] Juan José Londoño. ``El derecho a consumir con tranquilidad. Análisis comparado de políticas de producción y consumo de cannabis recreativo en América Latina''. BA in Political Science, Universidad de Medellín (with distinction).
+\item[2025] Juan Santiago Cárdenas. ``Análisis comparado de las elecciones a Senado en Colombia (2018--2022)''. BA in Political Science, Universidad de Medellín.
+\item[2023] Diana Andrade García. ``Paramilitarismo en Colombia: evolución ideológica en la historia''. BA in Political Science, Universidad de Medellín (with distinction).
+\end{cvlista}
+
+\subsection{Thesis committees}
+\begin{cvlista}
+\item[2025] Carlos Alberto Rivera España. Specialization in Politics, Network Analysis and Big Data. FLACSO Ecuador.
+\item[2024] Diego Carvajal. MRes in Comparative Politics, FLACSO Ecuador. Laura Donado. BA in Political Science, Universidad de Medellín.
+\item[2023] Valentina Grajales Sierra and Juan José Rincón. BA in Political Science, Universidad de Medellín.
+\end{cvlista}
+
+\section{Research experience}
+\begin{cvlista}
+\item[2026] Research assistant. Project ``La ampliación de las políticas sociales en los gobiernos de centro-derecha''. Principal investigator: Dr.\ Rossana Castiglioni.
+\end{cvlista}
+
+\section{Scholarships, grants and awards}
+\begin{cvlista}
+\item[2026] National Doctoral Scholarship. Agencia Nacional de Investigación y Desarrollo, ANID (Chile).
+\item[2026] Internal Doctoral Scholarship. Universidad Diego Portales (Chile).
+\item[2026] Travel grant. Vice-Rectorate for Research and Innovation, Universidad Diego Portales.
+\item[2025] Internal Doctoral Scholarship. Universidad Diego Portales (Chile).
+\item[2023] LASA Congress Travel Fund (Canada).
+\item[2022] Master's Thesis Funding Grant. FLACSO Ecuador.
+\item[2021] Academic Excellence Scholarship for the MRes in Comparative Politics. FLACSO Ecuador.
+\end{cvlista}
+
+\section{Presentations}
+\subsection{Invited talks}
+\begin{cvlista}
+\item[2025] CALAS -- Plataforma para el Diálogo, FLACSO Ecuador. ``¿Cómo perciben las ultraderechas las desigualdades en América Latina y Europa?''.
+\item[2025] Workshop de la Asociación Ecuatoriana de Ciencia Política, Universidad San Francisco de Quito. ``¿Por sus lecturas los conocerás? Análisis de los programas de introducción a la Ciencia Política en América Latina''.
+\item[2024] CALAS -- Plataforma para el Diálogo, Universidad Nacional de San Martín (Argentina). ``Mediaciones entre el Estado colombiano y los migrantes: mecanismos de participación y representación en las políticas públicas''.
+\end{cvlista}
+
+\subsection{Conferences and seminars}
+\begin{cvlista}
+\item[2026] II National Meeting of Doctoral Programs in Social Sciences. Temuco, Chile.
+\item[2026] XIII Congress of the Latin American Political Science Association (ALACIP). Buenos Aires. ``Élites partidistas en América Latina''; ``Construcción de un partido cristiano de derecha en el exterior''.
+\item[2025] Latin American Political Methodology Meeting (LAPolMeth). Attendee. Viña del Mar, Chile.
+\item[2025] XI Chilean Congress of Political Science. Talca, Chile. Three papers: the far right and inequalities; party competition in Paraguay and Colombia; introductory political science syllabi.
+\item[2025] VI Young Researchers Meeting on Inequality and Social Cohesion, Observatorio de Desigualdades. Santiago, Chile.
+\item[2024] VIII National Congress of Political Science (ACCPOL). Popayán, Colombia. Three papers.
+\item[2024] Latin American Studies Association (LASA). Bogotá, Colombia.
+\item[2023] 27th World Congress of Political Science (IPSA). Buenos Aires, Argentina. Two papers.
+\item[2023] Latin American Studies Association (LASA). Vancouver, Canada.
+\item[2022] III Ecuadorian Congress of Political Science. Quito, Ecuador.
+\item[2018] V National Congress of Political Science. Medellín, Colombia.
+\item[2018] II International Political Science Meeting. Popayán, Colombia.
+\item[2018] 8th Latin American and Caribbean Social Sciences Conference (CLACSO). Buenos Aires, Argentina.
+\end{cvlista}
+
+\section{Training}
+\begin{cvlista}
+\item[2026] Methods School, Universidad Católica del Uruguay: categorical choice and count models; experimental methods in the behavioral sciences.
+\item[2026] Summer School in Advanced Research Methods, UDP: causality in case studies and process tracing; experiments and causal inference.
+\item[2025] Diploma in University Teaching. IU Digital de Antioquia.
+\item[2025] First School for Young Researchers on Inequality and Social Cohesion, UDP: mixed methods; economic inequality; multiple correspondence analysis.
+\item[2022--24] Courses at FLACSO Ecuador: historical method and causal mechanisms; R Tidyverse; Atlas.ti; experiments and causal inference.
+\end{cvlista}
+
+\section{Professional experience}
+\begin{cvlista}
+\item[2026] Instructor, Leadership School in Democracy. Bancolombia and Universidad EAFIT.
+\item[2017--] Deputy director and editorial board member, Alponiente.com.
+\item[2023] Methodological support professional. Alcaldía de Medellín -- Universidad Nacional de Colombia.
+\item[2021] Professional for strategic engagement with territorial stakeholders. Alcaldía de Medellín -- Universidad de Antioquia.
+\item[2021] Support professional. Alcaldía de Medellín -- Institución Universitaria ITM.
+\item[2020--21] \textit{Community manager}. Pastoral Social -- Cáritas Diocesanas.
+\end{cvlista}
+
+\section{Professional service}
+\begin{cvlista}
+\item[2024--] Reviewer, thesis grant competition, FLACSO Ecuador.
+\item[2018--] Advisory member, Es de Politólogos.
+\end{cvlista}
+\textbf{Peer reviewer for:} \textit{Colombia Internacional}; \textit{Revista Uruguaya de Ciencia Política}; \textit{Izquierdas}; \textit{Historia y Comunicación Social}; \textit{Ciencias Sociales y Educación}; \textit{Democracias}; \textit{Co-herencia}.
+
+\section{Skills and memberships}
+\textbf{Software:} Stata (advanced), R (advanced), Atlas.ti (advanced), fs/QCA (basic).\\
+\textbf{Languages:} Spanish (native), English (good).\\
+\textbf{Memberships:} IPSA; LASA; ALACIP; GIPSAL; ACCPOL; AECIP.
+
+\section{References}
+\begin{itemize}[leftmargin=1.2em,itemsep=0.2em]
+\item Rossana Castiglioni. Full Professor, School of Political Science, Universidad Diego Portales. \href{mailto:rossana.castiglioni@udp.cl}{rossana.castiglioni@udp.cl}
+\item Juan Federico Pino Uribe. Full Professor, Department of Political Studies, FLACSO Ecuador. \href{mailto:jfpinofl@flacso.edu.ec}{jfpinofl@flacso.edu.ec}
+\item Cristina Echeverri Pineda. Professor, Department of Political Science, Universidad Nacional de Colombia. \href{mailto:cechevep@unal.edu.co}{cechevep@unal.edu.co}
+\item Gabriel Vommaro. Director, Master's Program in Political Sociology, Universidad Nacional de General San Martín. \href{mailto:gvommaro@unsam.edu.ar}{gvommaro@unsam.edu.ar}
+\item Rafael Piñeiro. Full Professor, Department of Social Sciences, Universidad Católica del Uruguay. \href{mailto:rafael.pineiro@ucu.edu.uy}{rafael.pineiro@ucu.edu.uy}
+\end{itemize}
+
+\end{document}
