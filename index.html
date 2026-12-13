@@ -29,7 +29,7 @@
    COLOUR and TYPE: azul marino como campo dominante, blanco, un azul vivo de acento; Lora para títulos, Inter para texto.
    LAYOUT: barra azul fija; ficha lateral + contenido en tarjetas; se apila en el móvil. */
 :root{color-scheme:light dark;
---bg:light-dark(#f6f7fb,#0b1020);--card:light-dark(#ffffff,#121a2e);--ink:light-dark(#141824,#e8ebf4);--soft:light-dark(#5a6275,#a3abc0);
+--bg:light-dark(#ffffff,#0b1020);--card:light-dark(#ffffff,#121a2e);--ink:light-dark(#141824,#e8ebf4);--soft:light-dark(#5a6275,#a3abc0);
 --line:light-dark(#e2e6ef,#232c44);--acc:light-dark(#1f4fb8,#8fb0ff);--tint:light-dark(#eef2fb,#16213b);
 --bar:light-dark(#11295e,#0a1430);--barink:#ffffff;--shadow:light-dark(0 1px 2px rgba(17,41,94,.06),0 1px 2px rgba(0,0,0,.4));
 --shadow2:light-dark(0 10px 28px -12px rgba(17,41,94,.28),0 10px 28px -12px rgba(0,0,0,.7));
@@ -69,7 +69,9 @@ aside h1{font-size:clamp(26px,2.6vw,30px);margin:20px 0 8px}
 .links svg{width:20px;height:20px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .mail{display:block;margin-top:14px;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
-section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(24px,4vw,44px);margin-bottom:clamp(28px,4vw,40px);box-shadow:var(--shadow)}
+section{padding-bottom:clamp(40px,6vw,72px);margin-bottom:clamp(40px,6vw,72px);border-bottom:1px solid var(--line)}
+section:last-child{border:0;margin:0;padding-bottom:0}
+.upd{margin:12px 0 0;font-size:13.5px;color:var(--soft)}
 .lead{font-family:Lora,serif;font-size:clamp(20px,2.1vw,23px);line-height:1.5;margin:0 0 20px}
 .prose p{max-width:70ch;margin:0 0 16px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
@@ -199,6 +201,7 @@ footer div{max-width:1240px;margin:auto;padding:24px max(5vw,16px);display:flex;
     <div class="box"><h3>Evaluador para revistas</h3><p><i>Colombia Internacional</i> · <i>Revista Uruguaya de Ciencia Política</i> · <i>Izquierdas</i> · <i>Historia y Comunicación Social</i> · <i>Ciencias Sociales y Educación</i> · <i>Democracias</i> · <i>Co-herencia</i></p></div>
    </div>
    <div class="row"><a class="btn" href="cv-es.pdf">CV en español (PDF)</a><a class="btn ghost" href="cv-en.pdf">CV in English (PDF)</a></div>
+   <p class="upd">Última actualización del CV: diciembre de 2026</p>
   </section>
 
   <section id="contacto" class="prose">
