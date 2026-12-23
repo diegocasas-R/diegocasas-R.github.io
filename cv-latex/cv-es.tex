@@ -1,61 +1,67 @@
 % =====================================================================
-%  CV de Diego Alejandro Casas-Ramírez (español)
+%  CV de Diego Alejandro Casas-Ramírez (español) · diseño clásico
 %  Cómo actualizarlo:
-%   - Cada línea del CV es un comando \item[AÑO] Texto.
-%   - Para agregar algo nuevo, copia una línea \item[...] y pégala arriba
-%     dentro de su sección (el orden es del más reciente al más antiguo).
-%   - Cambia la fecha de "Última actualización" al final del preámbulo.
-%   - Compila con pdfLaTeX (por ejemplo, en Overleaf) y descarga el PDF.
-%   - Sube el PDF a tu sitio con el nombre cv-es.pdf.
+%   - Cada entrada es \item[AÑO] Texto. Copia una y pégala arriba en su
+%     sección (de lo más reciente a lo más antiguo).
+%   - Cambia la fecha en \actualizado (abajo).
+%   - Compila con pdfLaTeX en Overleaf y sube el PDF como cv-es.pdf.
 % =====================================================================
 \documentclass[11pt,a4paper]{article}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[spanish,es-noquoting]{babel}
-\usepackage{charter}
-\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage[sc,osf]{mathpazo}          % Palatino con versalitas
+\linespread{1.05}
+\usepackage[a4paper,top=2.3cm,bottom=2.4cm,left=2.4cm,right=2.4cm]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{xcolor}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
+\usepackage{microtype}
 
-% --- Colores y estilo -------------------------------------------------
-\definecolor{acento}{HTML}{1D2BD8}
-\definecolor{gris}{HTML}{5B5F6B}
 \newcommand{\actualizado}{diciembre de 2026}  % <-- cambia esta fecha
 
+% Pie de página: nombre y número, como en un CV académico clásico
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[L]{\small\color{gris}Diego Alejandro Casas-Ramírez · CV}
-\fancyfoot[R]{\small\color{gris}Actualizado: \actualizado\ · \thepage}
+\fancyfoot[R]{\small\textsc{Diego Alejandro Casas-Ramírez} \quad|\quad \thepage}
+\fancypagestyle{primera}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}}
 
 \setlength{\parindent}{0pt}
-\titleformat{\section}{\large\bfseries\color{acento}}{}{0pt}{}[\vspace{-0.6em}\color{acento}\rule{\linewidth}{0.4pt}]
-\titlespacing*{\section}{0pt}{1.2em}{0.6em}
-\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
-\titlespacing*{\subsection}{0pt}{0.8em}{0.3em}
+\setlength{\parskip}{0pt}
+% Títulos de sección: versalitas en negrita con una línea fina debajo
+\titleformat{\section}{\normalsize\bfseries\scshape\large}{}{0pt}{}[{\vspace{2pt}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{1.4em}{0.7em}
+\titleformat{\subsection}{\normalsize\itshape}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{0.9em}{0.35em}
 
-% Lista con el año a la izquierda
+% Lista con la fecha en una columna a la izquierda
 \newenvironment{cvlista}
-  {\begin{description}[leftmargin=5.2em,labelwidth=4.6em,labelsep=0.6em,
-     itemsep=0.35em,parsep=0pt,font=\normalfont\color{gris}]}
+  {\begin{description}[leftmargin=5.4em,labelwidth=4.8em,labelsep=0.6em,
+     itemsep=0.3em,parsep=0pt,topsep=0pt,font=\normalfont]}
   {\end{description}}
 
 \begin{document}
+\thispagestyle{primera}
 
-% --- Encabezado -------------------------------------------------------
-{\LARGE\bfseries Diego Alejandro Casas-Ramírez}\par
-\vspace{0.4em}
-{\color{gris}Estudiante de doctorado · Universidad de Leiden y Universidad Diego Portales}\par
-\vspace{0.6em}
-\begin{tabular}{@{}l@{\hspace{2.5em}}l@{}}
-Correo: \href{mailto:diego.casas@mail.udp.cl}{diego.casas@mail.udp.cl} & ORCID: \href{https://orcid.org/0000-0001-6414-364X}{0000-0001-6414-364X} \\
-\phantom{Correo: }\href{mailto:casasramirezda@vuw.leidenuniv.nl}{casasramirezda@vuw.leidenuniv.nl} & \href{https://scholar.google.es/citations?user=0y1VVCcAAAAJ}{Google Scholar} \\
-Universidad Diego Portales, Ejército 260, Santiago, Chile & \\
-\end{tabular}
+% --- Encabezado ------------------------------------------------------
+\begin{center}
+{\fontsize{24}{28}\selectfont\scshape Diego Alejandro Casas-Ramírez}\par
+\vspace{0.5em}
+{\itshape Estudiante de doctorado · Universidad de Leiden y Universidad Diego Portales}\par
+\vspace{0.7em}
+\small
+Universidad Diego Portales, Ejército 260, Santiago, Chile\\[2pt]
+\href{mailto:diego.casas@mail.udp.cl}{diego.casas@mail.udp.cl} \enspace·\enspace
+\href{mailto:casasramirezda@vuw.leidenuniv.nl}{casasramirezda@vuw.leidenuniv.nl}\\[2pt]
+ORCID: \href{https://orcid.org/0000-0001-6414-364X}{0000-0001-6414-364X} \enspace·\enspace
+\href{https://scholar.google.es/citations?user=0y1VVCcAAAAJ}{Google Scholar} \enspace·\enspace
+\href{https://diegocasas-r.github.io/}{diegocasas-r.github.io}
+\end{center}
+\vspace{-0.4em}
 
 \section{Posiciones actuales}
 \begin{cvlista}
@@ -70,7 +76,7 @@ Política comparada; elecciones; partidos políticos; comportamiento político-e
 \section{Educación}
 \begin{cvlista}
 \item[2025--] Doctorado. Universidad de Leiden (Países Bajos) y Universidad Diego Portales (Chile). Tesis: «Cuando la derecha apoya la redistribución: adaptación estratégica frente a las desigualdades en los partidos políticos de derecha en América Latina». Supervisoras: Dra.\ Rossana Castiglioni y Dra.\ María Gabriela Palacio.
-\item[2024] Magíster (MRes) en Política Comparada. FLACSO Ecuador. Tesis distinguida: «Análisis de los factores contextuales que influyen en el comportamiento electoral de colombianos y ecuatorianos en el exterior (2009--2022)».
+\item[2024] Magíster (MRes) en Política Comparada. FLACSO Ecuador. Tesis distinguida: «Análisis de los factores contextuales que influyen en el comportamiento electoral de colombianos y ecuatorianos en el exterior (2009--2022)». Tutor: Juan Federico Pino-Uribe.
 \item[2020] Politólogo. Universidad Pontificia Bolivariana (Medellín, Colombia). Prácticas: asistente de investigación en la Universidad de Medellín.
 \end{cvlista}
 
@@ -245,4 +251,7 @@ Política comparada; elecciones; partidos políticos; comportamiento político-e
 \item Gabriel Vommaro. Director, Maestría en Sociología Política, Universidad Nacional de General San Martín. \href{mailto:gvommaro@unsam.edu.ar}{gvommaro@unsam.edu.ar}
 \end{itemize}
 
+
+\vfill
+\begin{flushright}\small\itshape Última actualización: \actualizado\end{flushright}
 \end{document}
