@@ -188,7 +188,8 @@ footer div{max-width:1240px;margin:auto;padding:24px max(5vw,16px);display:flex;
     <p>Escríbeme a <b>diego.casas "@" mail.udp.cl</b>.</p>
     <div class="row"><a class="btn" href="#contacto">Contacto para prensa</a></div>
    </div>
-
+   <p class="sub">En medios</p>
+   <div id="media"></div>
   </section>
 
   <section id="cv">
@@ -249,6 +250,9 @@ const wip=[
  {y:"",t:"Orden en la lista, liderazgos y clientelismo: la competencia partidaria en Paraguay y Colombia (2006–2023)",a:"Con Jesús Guzmán y Guzmán Ibarra",j:"Documento de trabajo"},
  {y:"",t:"Can you recognize them by their syllabus? Analysis of introductory political science programs in the Andean region",a:"Con Felipe Murillo Carvajal y Sergio Huertas",j:"Documento de trabajo"}
 ];
+const media=[
+ {y:"Dic 2026",t:"¿Sirve seguir hablando de «izquierda y derecha»? Cómo entender las nuevas divisiones políticas en el mundo",a:"Nota de Javier Pérez",j:"Radio Universidad de Chile",u:"https://radio.uchile.cl/2026/12/12/sirve-seguir-hablando-de-izquierda-y-derecha-como-entender-las-nuevas-divisiones-politicas-en-el-mundo/"}
+];
 const cursos=[
  {t:"Economía política",r:"Asistente de cátedra · Universidad Diego Portales · 2026",d:"Pregrado en Ciencia Política, con el profesor Aldo Madariaga."},
  {t:"Investigación aplicada",r:"IU Digital de Antioquia · actualmente",d:"Diseño y desarrollo de proyectos de investigación."},
@@ -264,6 +268,7 @@ document.getElementById('pubs').innerHTML=pubs.map(row).join('');
 document.getElementById('caps').innerHTML=caps.map(row).join('');
 document.getElementById('res').innerHTML=res.map(row).join('');
 document.getElementById('wip').innerHTML=wip.map(row).join('');
+document.getElementById('media').innerHTML=media.map(row).join('');
 document.getElementById('cursos').innerHTML=cursos.map(c=>`<div class="box"><h3>${c.t}</h3><p>${c.r}</p><p>${c.d}</p></div>`).join('');
 const root=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
 document.getElementById('mode').addEventListener('click',()=>{const cur=root.dataset.theme||(mq.matches?'dark':'light');const nx=cur==='dark'?'light':'dark';root.dataset.theme=nx;try{localStorage.setItem('tema',nx)}catch(e){}});
